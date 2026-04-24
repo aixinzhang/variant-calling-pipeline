@@ -105,7 +105,7 @@ This pipeline follows Nextflow DSL2 best practices:
 
 **Aixin Zhang**
 Scientific Data Analyst at Allen Institute for Brain Science
-Built as a learning exercise transitioning from academic spatial transcriptomics to industry NGS pipelines.
+
 
 ## License
 

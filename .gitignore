@@ -1,0 +1,32 @@
+# Nextflow
+work/
+.nextflow*
+trace.txt
+
+# Pipeline outputs (these are generated, not source code)
+results/
+
+# Large data files (don't commit FASTQs, BAMs, or VCFs)
+data/*.fastq.gz
+data/*.fq.gz
+data/*.bam
+data/*.bai
+data/*.vcf
+data/*.vcf.gz
+data/*.fa
+data/*.fai
+data/*.bwt
+data/*.pac
+data/*.sa
+data/*.amb
+data/*.ann
+
+# Keep the data folder structure but don't commit data
+!data/.gitkeep
+
+# Mac stuff
+.DS_Store
+
+# Editor stuff
+.vscode/
+*.swp
